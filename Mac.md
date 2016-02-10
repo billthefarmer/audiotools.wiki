@@ -2,10 +2,11 @@
 
 Mac versions of the audio tools have been released.
 
-<table border='0' cellspacing='20'><tr><td><h2>Audio Signal Generator</h2></td><td>
-<h2>Audio Level Measuring Set</h2></td></tr><tr><td>
-<img src='http://audiotools.googlecode.com/files/SigGenMac.png' /></td><td valign='top'>
-<img src='http://audiotools.googlecode.com/files/LMSMac.png' /></td></tr></table>
+## Audio Signal Generator ##
+![http://audiotools.googlecode.com/files/SigGenMac.png](http://audiotools.googlecode.com/files/SigGenMac.png)
+
+## Audio Level Measuring Set</h2></td></tr><tr><td>
+![http://audiotools.googlecode.com/files/LMSMac.png](http://audiotools.googlecode.com/files/LMSMac.png)
 
 ## Audio Selective Level Measuring Set ##
 ![http://audiotools.googlecode.com/files/SLMSMac.png](http://audiotools.googlecode.com/files/SLMSMac.png)
